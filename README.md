@@ -41,3 +41,6 @@ Office365Portals
 
 # Retention Policy Tag - for Online Archive
 [https://compliance.microsoft.com/exchangeinformationgovernance?viewid=exoRetentionPolicyTag](https://compliance.microsoft.com/exchangeinformationgovernance?viewid=exoRetentionPolicyTag)
+
+# Mailbox Usage Report
+[https://admin.microsoft.com/#/reportsUsage/MailboxUsage](https://admin.microsoft.com/#/reportsUsage/MailboxUsage)
