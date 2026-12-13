@@ -81,12 +81,13 @@
 | Per-User MFA (Legacy Azure AD) | https://account.activedirectory.windowsazure.com/UserManagement/MultifactorVerification.aspx |
 | GoDaddy Microsoft 365 – Включване/изключване на MFA (Ръководство) | https://www.godaddy.com/help/enable-or-disable-multi-factor-authentication-32039 |
 
-#### Exchange и OneDrive
+#### Exchange, SharePoint и OneDrive
 
 | Портал | Линк |
 | --- | --- |
 | Exchange Admin Center (Mailboxes) | https://admin.exchange.microsoft.com/#/mailboxes |
 | Exchange Transport Rules | https://admin.exchange.microsoft.com/#/transportrules |
+| SharePoint Admin Center | https://admin.microsoft.com/sharepoint |
 | OneDrive Recycle Bin | `https://<tenant>.sharepoint.com/recycle` |
 | OneDrive Second-Stage Recycle Bin | `https://<tenant>.sharepoint.com/secondstagerecyclebin` |
 
@@ -181,12 +182,13 @@ A quick reference of direct links to commonly used Microsoft 365 / Office 365 si
 | Per-User MFA (Legacy Azure AD) | https://account.activedirectory.windowsazure.com/UserManagement/MultifactorVerification.aspx |
 | GoDaddy Microsoft 365 – Enable/Disable MFA (Help) | https://www.godaddy.com/help/enable-or-disable-multi-factor-authentication-32039 |
 
-#### Exchange & OneDrive
+#### Exchange, SharePoint & OneDrive
 
 | Portal | Link |
 | --- | --- |
 | Exchange Admin Center (Mailboxes) | https://admin.exchange.microsoft.com/#/mailboxes |
 | Exchange Transport Rules | https://admin.exchange.microsoft.com/#/transportrules |
+| SharePoint Admin Center | https://admin.microsoft.com/sharepoint |
 | OneDrive Recycle Bin | `https://<tenant>.sharepoint.com/recycle` |
 | OneDrive Second-Stage Recycle Bin | `https://<tenant>.sharepoint.com/secondstagerecyclebin` |
 
