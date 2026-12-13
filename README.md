@@ -24,43 +24,88 @@
 
 ### Портали
 
-#### Вход
+#### Вход и потребителски портали
 
 | Портал | Линк |
 | --- | --- |
 | Office.com | https://www.office.com/ |
 | Office 365 Portal | https://portal.office.com/ |
 | Личен Microsoft акаунт | https://login.live.com/ |
+| Моите групи (My Account) | https://myaccount.microsoft.com/groups |
+| Свързани приложения (My Applications) | https://myapplications.microsoft.com/ |
+| Настройка на MFA / Security Info (My Sign-Ins) | https://mysignins.microsoft.com/security-info (https://aka.ms/mfasetup) |
 
 #### Сигурност и Microsoft 365 Defender
 
 | Портал | Линк |
 | --- | --- |
 | Microsoft 365 Defender | https://security.microsoft.com/ |
-| Quarantine | https://admin.protection.outlook.com/quarantine |
+| Microsoft Defender for Cloud Apps | https://portal.cloudappsecurity.com/ |
+| Quarantine (Defender) | https://security.microsoft.com/quarantine |
+| Quarantine (Legacy) | https://admin.protection.outlook.com/quarantine |
 | Anti-Spam Policy | https://security.microsoft.com/antispam |
 | Anti-Phishing Policies | https://security.microsoft.com/antiphishing |
 | Spam Content Filter (Legacy EAC) | https://outlook.office365.com/ecp/Antispam/SpamContentFilter.slab |
+| Tenant Allow/Block Lists | https://security.microsoft.com/tenantAllowBlockList |
 | Tenant Allow/Block Lists (Spoof) | https://security.microsoft.com/tenantAllowBlockList?viewid=SpoofItem |
 | Advanced Delivery – Phishing Simulation | https://security.microsoft.com/advanceddelivery?viewid=PhishingSimulation |
+| Alerts | https://security.microsoft.com/viewalertsv2 |
+| Submissions | https://security.microsoft.com/reportsubmission?viewid=user |
+| Threat Explorer | https://security.microsoft.com/threatexplorer |
+| Advanced Hunting | https://security.microsoft.com/v2/advanced-hunting |
+| Real-Time Reports (Malware & Phishing) | https://security.microsoft.com/realtimereportsv3?viewid=TiLitePhish |
+| Risky Users (Entra ID Protection) | https://portal.azure.com/#view/Microsoft_AAD_IAM/IdentityProtectionMenuBlade/~/RiskyUsers/ViaAlert/true |
+| Defender Endpoint Custom Indicators (Whitelisting) | https://security.microsoft.com/securitysettings/endpoints/custom_ti_indicators |
 
 #### Съответствие и архивиране
 
 | Портал | Линк |
 | --- | --- |
+| Microsoft Purview Compliance Portal | https://compliance.microsoft.com/ |
 | Audit Log Search | https://compliance.microsoft.com/auditlogsearch |
-| Retention Policy Tags (Online Archive) | https://compliance.microsoft.com/exchangeinformationgovernance?viewid=exoRetentionPolicyTag |
+| Content Search | https://compliance.microsoft.com/contentsearchv2 |
+| Data Lifecycle Management (Microsoft Purview) | https://purview.microsoft.com/datalifecyclemanagement |
+| MRM Retention Policies (Microsoft Purview) | https://purview.microsoft.com/datalifecyclemanagement/exchange/retentionpolicies |
+| MRM Retention Tags (Microsoft Purview) | https://purview.microsoft.com/datalifecyclemanagement/exchange/retentiontags |
+| Retention Policy Tags (Online Archive, Legacy) | https://compliance.microsoft.com/exchangeinformationgovernance?viewid=exoRetentionPolicyTag |
+| Journal Rules (Microsoft Purview) | https://purview.microsoft.com/datalifecyclemanagement/exchange/journalrules |
+
+#### Потребители и устройства
+
+| Портал | Линк |
+| --- | --- |
+| Microsoft Entra Admin Center | https://entra.microsoft.com/ |
+| Microsoft Intune Admin Center | https://intune.microsoft.com/#home |
+| Device Management (Mobile App & Data Leak Protection) | https://devicemanagement.microsoft.com/ |
+| Devices & BitLocker (Azure Portal) | https://portal.azure.com/#view/Microsoft_AAD_Devices/DevicesMenuBlade/~/Overview/menuId~/null |
+| Per-User MFA (Legacy Azure AD) | https://account.activedirectory.windowsazure.com/UserManagement/MultifactorVerification.aspx |
+| GoDaddy Microsoft 365 – Включване/изключване на MFA (Ръководство) | https://www.godaddy.com/help/enable-or-disable-multi-factor-authentication-32039 |
+
+#### Exchange и OneDrive
+
+| Портал | Линк |
+| --- | --- |
+| Exchange Admin Center (Mailboxes) | https://admin.exchange.microsoft.com/#/mailboxes |
+| Exchange Transport Rules | https://admin.exchange.microsoft.com/#/transportrules |
+| OneDrive Recycle Bin | `https://<tenant>.sharepoint.com/recycle` |
+| OneDrive Second-Stage Recycle Bin | `https://<tenant>.sharepoint.com/secondstagerecyclebin` |
 
 #### Администриране и отчети
 
 | Портал | Линк |
 | --- | --- |
+| Microsoft 365 Admin Center | https://admin.microsoft.com/ |
+| Active Users (Microsoft 365 Admin Center) | https://admin.microsoft.com/Adminportal/Home#/users |
 | Mailbox Usage Report | https://admin.microsoft.com/#/reportsUsage/MailboxUsage |
+| Service Health Status | https://status.cloud.microsoft/ |
+| Tenant ID Overview (Azure Portal) | https://portal.azure.com/#view/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/~/Overview |
+| Tenant ID Lookup | https://gettenantpartitionweb.azurewebsites.net/ |
 
 ### Бележки
 
 - Някои по-стари URL адреси (напр. `compliance.microsoft.com`, `admin.protection.outlook.com` и `outlook.office365.com/ecp`) може да пренасочват към по-новите портали на Microsoft Purview / Defender или да бъдат заменени от Microsoft.
-- При добавяне на нови линкове премахвайте специфични за даден тенант или акаунт параметри от URL адреса (като `auth_upn=`).
+- При добавяне на нови линкове премахвайте специфични за даден тенант или акаунт параметри от URL адреса (като `auth_upn=` и `tid=`).
+- За линкове със заместител `<tenant>` заменете `<tenant>` с името на вашия тенант.
 
 ### Лиценз
 
@@ -79,43 +124,88 @@ A quick reference of direct links to commonly used Microsoft 365 / Office 365 si
 
 ### Portals
 
-#### Sign-In
+#### Sign-In & User Portals
 
 | Portal | Link |
 | --- | --- |
 | Office.com | https://www.office.com/ |
 | Office 365 Portal | https://portal.office.com/ |
 | Personal Microsoft Account Login | https://login.live.com/ |
+| My Account Groups | https://myaccount.microsoft.com/groups |
+| Connected Apps (My Applications) | https://myapplications.microsoft.com/ |
+| MFA Setup / Security Info (My Sign-Ins) | https://mysignins.microsoft.com/security-info (https://aka.ms/mfasetup) |
 
 #### Security & Microsoft 365 Defender
 
 | Portal | Link |
 | --- | --- |
 | Microsoft 365 Defender | https://security.microsoft.com/ |
-| Quarantine | https://admin.protection.outlook.com/quarantine |
+| Microsoft Defender for Cloud Apps | https://portal.cloudappsecurity.com/ |
+| Quarantine (Defender) | https://security.microsoft.com/quarantine |
+| Quarantine (Legacy) | https://admin.protection.outlook.com/quarantine |
 | Anti-Spam Policy | https://security.microsoft.com/antispam |
 | Anti-Phishing Policies | https://security.microsoft.com/antiphishing |
 | Spam Content Filter (Legacy EAC) | https://outlook.office365.com/ecp/Antispam/SpamContentFilter.slab |
+| Tenant Allow/Block Lists | https://security.microsoft.com/tenantAllowBlockList |
 | Tenant Allow/Block Lists (Spoof) | https://security.microsoft.com/tenantAllowBlockList?viewid=SpoofItem |
 | Advanced Delivery – Phishing Simulation | https://security.microsoft.com/advanceddelivery?viewid=PhishingSimulation |
+| Alerts | https://security.microsoft.com/viewalertsv2 |
+| Submissions | https://security.microsoft.com/reportsubmission?viewid=user |
+| Threat Explorer | https://security.microsoft.com/threatexplorer |
+| Advanced Hunting | https://security.microsoft.com/v2/advanced-hunting |
+| Real-Time Reports (Malware & Phishing) | https://security.microsoft.com/realtimereportsv3?viewid=TiLitePhish |
+| Risky Users (Entra ID Protection) | https://portal.azure.com/#view/Microsoft_AAD_IAM/IdentityProtectionMenuBlade/~/RiskyUsers/ViaAlert/true |
+| Defender Endpoint Custom Indicators (Whitelisting) | https://security.microsoft.com/securitysettings/endpoints/custom_ti_indicators |
 
 #### Compliance & Governance
 
 | Portal | Link |
 | --- | --- |
+| Microsoft Purview Compliance Portal | https://compliance.microsoft.com/ |
 | Audit Log Search | https://compliance.microsoft.com/auditlogsearch |
-| Retention Policy Tags (Online Archive) | https://compliance.microsoft.com/exchangeinformationgovernance?viewid=exoRetentionPolicyTag |
+| Content Search | https://compliance.microsoft.com/contentsearchv2 |
+| Data Lifecycle Management (Microsoft Purview) | https://purview.microsoft.com/datalifecyclemanagement |
+| MRM Retention Policies (Microsoft Purview) | https://purview.microsoft.com/datalifecyclemanagement/exchange/retentionpolicies |
+| MRM Retention Tags (Microsoft Purview) | https://purview.microsoft.com/datalifecyclemanagement/exchange/retentiontags |
+| Retention Policy Tags (Online Archive, Legacy) | https://compliance.microsoft.com/exchangeinformationgovernance?viewid=exoRetentionPolicyTag |
+| Journal Rules (Microsoft Purview) | https://purview.microsoft.com/datalifecyclemanagement/exchange/journalrules |
+
+#### User & Device Management
+
+| Portal | Link |
+| --- | --- |
+| Microsoft Entra Admin Center | https://entra.microsoft.com/ |
+| Microsoft Intune Admin Center | https://intune.microsoft.com/#home |
+| Device Management (Mobile App & Data Leak Protection) | https://devicemanagement.microsoft.com/ |
+| Devices & BitLocker (Azure Portal) | https://portal.azure.com/#view/Microsoft_AAD_Devices/DevicesMenuBlade/~/Overview/menuId~/null |
+| Per-User MFA (Legacy Azure AD) | https://account.activedirectory.windowsazure.com/UserManagement/MultifactorVerification.aspx |
+| GoDaddy Microsoft 365 – Enable/Disable MFA (Help) | https://www.godaddy.com/help/enable-or-disable-multi-factor-authentication-32039 |
+
+#### Exchange & OneDrive
+
+| Portal | Link |
+| --- | --- |
+| Exchange Admin Center (Mailboxes) | https://admin.exchange.microsoft.com/#/mailboxes |
+| Exchange Transport Rules | https://admin.exchange.microsoft.com/#/transportrules |
+| OneDrive Recycle Bin | `https://<tenant>.sharepoint.com/recycle` |
+| OneDrive Second-Stage Recycle Bin | `https://<tenant>.sharepoint.com/secondstagerecyclebin` |
 
 #### Administration & Reports
 
 | Portal | Link |
 | --- | --- |
+| Microsoft 365 Admin Center | https://admin.microsoft.com/ |
+| Active Users (Microsoft 365 Admin Center) | https://admin.microsoft.com/Adminportal/Home#/users |
 | Mailbox Usage Report | https://admin.microsoft.com/#/reportsUsage/MailboxUsage |
+| Service Health Status | https://status.cloud.microsoft/ |
+| Tenant ID Overview (Azure Portal) | https://portal.azure.com/#view/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/~/Overview |
+| Tenant ID Lookup | https://gettenantpartitionweb.azurewebsites.net/ |
 
 ### Notes
 
 - Some legacy URLs (such as `compliance.microsoft.com`, `admin.protection.outlook.com`, and `outlook.office365.com/ecp`) may redirect to newer Microsoft Purview / Defender portals or be deprecated by Microsoft.
-- When adding new links, strip any tenant- or user-specific query parameters (such as `auth_upn=`) before committing.
+- When adding new links, strip any tenant- or user-specific query parameters (such as `auth_upn=` and `tid=`) before committing.
+- For links containing `<tenant>`, replace `<tenant>` with your tenant name.
 
 ### License
 
