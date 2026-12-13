@@ -99,6 +99,7 @@
 | Teams Admin Center | https://admin.teams.microsoft.com/ |
 | Power Platform Admin Center | https://admin.powerplatform.microsoft.com/ |
 | Microsoft 365 Apps Admin Center | https://config.office.com/ |
+| Viva Engage Admin Center | https://engage.cloud.microsoft/ |
 | Active Users (Microsoft 365 Admin Center) | https://admin.microsoft.com/Adminportal/Home#/users |
 | Mailbox Usage Report | https://admin.microsoft.com/#/reportsUsage/MailboxUsage |
 | Service Health Status | https://status.cloud.microsoft/ |
@@ -203,6 +204,7 @@ A quick reference of direct links to commonly used Microsoft 365 / Office 365 si
 | Teams Admin Center | https://admin.teams.microsoft.com/ |
 | Power Platform Admin Center | https://admin.powerplatform.microsoft.com/ |
 | Microsoft 365 Apps Admin Center | https://config.office.com/ |
+| Viva Engage Admin Center | https://engage.cloud.microsoft/ |
 | Active Users (Microsoft 365 Admin Center) | https://admin.microsoft.com/Adminportal/Home#/users |
 | Mailbox Usage Report | https://admin.microsoft.com/#/reportsUsage/MailboxUsage |
 | Service Health Status | https://status.cloud.microsoft/ |
