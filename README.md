@@ -43,7 +43,7 @@
 | Microsoft Defender for Cloud Apps | https://portal.cloudappsecurity.com/ |
 | Quarantine (Defender) | https://security.microsoft.com/quarantine |
 | Quarantine (Legacy) | https://admin.protection.outlook.com/quarantine |
-| Anti-Spam Policy | https://security.microsoft.com/antispam |
+| Anti-Spam Policies (вкл. Outbound Automatic Forwarding) | https://security.microsoft.com/antispam |
 | Anti-Phishing Policies | https://security.microsoft.com/antiphishing |
 | Spam Content Filter (Legacy EAC) | https://outlook.office365.com/ecp/Antispam/SpamContentFilter.slab |
 | Tenant Allow/Block Lists | https://security.microsoft.com/tenantAllowBlockList |
@@ -93,6 +93,7 @@
 | --- | --- |
 | Exchange Admin Center (Mailboxes) | https://admin.exchange.microsoft.com/#/mailboxes |
 | Exchange Transport Rules | https://admin.exchange.microsoft.com/#/transportrules |
+| Exchange Remote Domains (Automatic Forwarding) | https://admin.exchange.microsoft.com/#/remotedomains |
 | SharePoint Admin Center | https://admin.microsoft.com/sharepoint |
 | OneDrive Recycle Bin | `https://<tenant>.sharepoint.com/recycle` |
 | OneDrive Second-Stage Recycle Bin | `https://<tenant>.sharepoint.com/secondstagerecyclebin` |
@@ -154,7 +155,7 @@ A quick reference of direct links to commonly used Microsoft 365 / Office 365 si
 | Microsoft Defender for Cloud Apps | https://portal.cloudappsecurity.com/ |
 | Quarantine (Defender) | https://security.microsoft.com/quarantine |
 | Quarantine (Legacy) | https://admin.protection.outlook.com/quarantine |
-| Anti-Spam Policy | https://security.microsoft.com/antispam |
+| Anti-Spam Policies (incl. Outbound Automatic Forwarding) | https://security.microsoft.com/antispam |
 | Anti-Phishing Policies | https://security.microsoft.com/antiphishing |
 | Spam Content Filter (Legacy EAC) | https://outlook.office365.com/ecp/Antispam/SpamContentFilter.slab |
 | Tenant Allow/Block Lists | https://security.microsoft.com/tenantAllowBlockList |
@@ -204,6 +205,7 @@ A quick reference of direct links to commonly used Microsoft 365 / Office 365 si
 | --- | --- |
 | Exchange Admin Center (Mailboxes) | https://admin.exchange.microsoft.com/#/mailboxes |
 | Exchange Transport Rules | https://admin.exchange.microsoft.com/#/transportrules |
+| Exchange Remote Domains (Automatic Forwarding) | https://admin.exchange.microsoft.com/#/remotedomains |
 | SharePoint Admin Center | https://admin.microsoft.com/sharepoint |
 | OneDrive Recycle Bin | `https://<tenant>.sharepoint.com/recycle` |
 | OneDrive Second-Stage Recycle Bin | `https://<tenant>.sharepoint.com/secondstagerecyclebin` |
