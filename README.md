@@ -59,6 +59,7 @@
 | Entra ID Protection – Sign-In Risk Policy | https://entra.microsoft.com/#view/Microsoft_AAD_IAM/IdentityProtectionMenuBlade/~/SignInPolicy |
 | Entra ID Protection – MFA Registration Policy | https://entra.microsoft.com/#view/Microsoft_AAD_IAM/IdentityProtectionMenuBlade/~/MfaPolicy |
 | Conditional Access – Policies (вкл. Microsoft-managed) | https://entra.microsoft.com/#view/Microsoft_AAD_ConditionalAccess/ConditionalAccessBlade/~/Policies |
+| Security Defaults (Azure Portal – Properties; вкл. изключване на MFA) | https://portal.azure.com/#view/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/~/Overview |
 | Per-User MFA (Legacy Azure AD) | https://account.activedirectory.windowsazure.com/UserManagement/MultifactorVerification.aspx |
 | Authentication Methods – Policies | https://entra.microsoft.com/#view/Microsoft_AAD_IAM/AuthenticationMethodsMenuBlade/~/AdminAuthMethods |
 | Defender Endpoint Custom Indicators (Whitelisting) | https://security.microsoft.com/securitysettings/endpoints/custom_ti_indicators |
@@ -171,6 +172,7 @@ A quick reference of direct links to commonly used Microsoft 365 / Office 365 si
 | Entra ID Protection – Sign-In Risk Policy | https://entra.microsoft.com/#view/Microsoft_AAD_IAM/IdentityProtectionMenuBlade/~/SignInPolicy |
 | Entra ID Protection – MFA Registration Policy | https://entra.microsoft.com/#view/Microsoft_AAD_IAM/IdentityProtectionMenuBlade/~/MfaPolicy |
 | Conditional Access – Policies (incl. Microsoft-managed) | https://entra.microsoft.com/#view/Microsoft_AAD_ConditionalAccess/ConditionalAccessBlade/~/Policies |
+| Security Defaults (Azure Portal – Properties; incl. disabling MFA) | https://portal.azure.com/#view/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/~/Overview |
 | Per-User MFA (Legacy Azure AD) | https://account.activedirectory.windowsazure.com/UserManagement/MultifactorVerification.aspx |
 | Authentication Methods – Policies | https://entra.microsoft.com/#view/Microsoft_AAD_IAM/AuthenticationMethodsMenuBlade/~/AdminAuthMethods |
 | Defender Endpoint Custom Indicators (Whitelisting) | https://security.microsoft.com/securitysettings/endpoints/custom_ti_indicators |
