@@ -98,6 +98,7 @@
 | Exchange Admin Center (Mailboxes) | https://admin.exchange.microsoft.com/#/mailboxes |
 | Exchange Transport Rules | https://admin.exchange.microsoft.com/#/transportrules |
 | Exchange Remote Domains (Automatic Forwarding) | https://admin.exchange.microsoft.com/#/remotedomains |
+| Exchange Contacts (преглед и редакция на външни потребители извън тенанта) | https://admin.cloud.microsoft/exchange?#/contacts |
 | SharePoint Admin Center | https://admin.microsoft.com/sharepoint |
 | OneDrive Recycle Bin | `https://<tenant>.sharepoint.com/recycle` |
 | OneDrive Second-Stage Recycle Bin | `https://<tenant>.sharepoint.com/secondstagerecyclebin` |
@@ -112,6 +113,7 @@
 | Microsoft 365 Apps Admin Center | https://config.office.com/ |
 | Viva Engage Admin Center | https://engage.cloud.microsoft/ |
 | Active Users (Microsoft 365 Admin Center) | https://admin.microsoft.com/Adminportal/Home#/users |
+| Teams & Groups (вкл. Distribution Lists и Mail-Enabled Security Groups) | https://admin.cloud.microsoft/#/groups/_/DistributionList |
 | Mailbox Usage Report | https://admin.microsoft.com/#/reportsUsage/MailboxUsage |
 | Service Health Status | https://status.cloud.microsoft/ |
 | Tenant ID Overview (Azure Portal) | https://portal.azure.com/#view/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/~/Overview |
@@ -214,6 +216,7 @@ A quick reference of direct links to commonly used Microsoft 365 / Office 365 si
 | Exchange Admin Center (Mailboxes) | https://admin.exchange.microsoft.com/#/mailboxes |
 | Exchange Transport Rules | https://admin.exchange.microsoft.com/#/transportrules |
 | Exchange Remote Domains (Automatic Forwarding) | https://admin.exchange.microsoft.com/#/remotedomains |
+| Exchange Contacts (view and edit external users outside the tenant) | https://admin.cloud.microsoft/exchange?#/contacts |
 | SharePoint Admin Center | https://admin.microsoft.com/sharepoint |
 | OneDrive Recycle Bin | `https://<tenant>.sharepoint.com/recycle` |
 | OneDrive Second-Stage Recycle Bin | `https://<tenant>.sharepoint.com/secondstagerecyclebin` |
@@ -228,6 +231,7 @@ A quick reference of direct links to commonly used Microsoft 365 / Office 365 si
 | Microsoft 365 Apps Admin Center | https://config.office.com/ |
 | Viva Engage Admin Center | https://engage.cloud.microsoft/ |
 | Active Users (Microsoft 365 Admin Center) | https://admin.microsoft.com/Adminportal/Home#/users |
+| Teams & Groups (incl. Distribution Lists and Mail-Enabled Security Groups) | https://admin.cloud.microsoft/#/groups/_/DistributionList |
 | Mailbox Usage Report | https://admin.microsoft.com/#/reportsUsage/MailboxUsage |
 | Service Health Status | https://status.cloud.microsoft/ |
 | Tenant ID Overview (Azure Portal) | https://portal.azure.com/#view/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/~/Overview |
